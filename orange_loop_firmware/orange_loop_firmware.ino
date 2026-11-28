@@ -4,6 +4,7 @@
 
 STM32RTC& rtc = STM32RTC::getInstance();
 
+
 // HCMS39xx(uint8_t num_chars, uint8_t data_pin, uint8_t rs_pin, uint8_t clk_pin, uint8_t ce_pin, uint8_t blank_pin)
 HCMS39xx myDisplay1(16, PA7, PA5, PA4, PA6, PA8); // osc_select_pin tied high
 HCMS39xx myDisplay2(20, PA3, PA5, PA4, PA2, PA8); // osc_select_pin tied high
@@ -120,6 +121,7 @@ void setup() {
     uint32_t unixTime = 1752700800UL; // 17 Jul 2025 00:00:00 UTC
     rtc.setEpoch(unixTime);
   }
+
 
   delay(500);
 }
